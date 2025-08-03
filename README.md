@@ -1,1 +1,0 @@
-\# E-learnThis is a project for detecting student engagement in E-learning platforms using OpenCV and basic ML techniques.
